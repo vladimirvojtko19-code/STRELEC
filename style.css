@@ -3046,12 +3046,19 @@ button[class~="bg-yellow-300"] {
 
 html {
   height: 100%;
+  overflow: hidden;
   scroll-behavior: smooth;
 }
 
 body {
-  height: auto;
-  min-height: 100%;
+  position: fixed;
+  inset: 0;
+  height: 100%;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scroll-behavior: smooth;
 }
 
 body,
