@@ -1644,8 +1644,6 @@ body > footer {
 body {
   position: relative;
   isolation: isolate;
-  height: 100000%;
-  overflow: hidden;
 }
 
 .ambient-pitch-motion {
@@ -3045,4 +3043,10 @@ button[class~="bg-yellow-300"] {
   #dailyQuestsContainer > div {
     transition: none !important;
   }
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
 }
