@@ -786,6 +786,7 @@ body.pitch-bg {
     radial-gradient(ellipse 52rem 30rem at 88% -12%, rgba(52, 126, 91, 0.19), transparent 70%),
     radial-gradient(ellipse 44rem 26rem at -14% 42%, rgba(55, 119, 108, 0.09), transparent 72%),
     linear-gradient(155deg, #0d1919 0%, #091212 49%, #080e10 100%) !important;
+  background-color: var(--page) !important;
   color: var(--ink);
   font-family: "Manrope", "Segoe UI", sans-serif;
 }
