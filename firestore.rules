@@ -1,0 +1,20 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/gameSaves/{saveId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    match /users/{userId}/billing/{billingId} {
+      allow read: if request.auth != null
+        && request.auth.uid == userId
+        && billingId == 'current';
+      allow write: if false;
+    }
+
+    match /stripeCustomers/{userId} {
+      allow read, write: if false;
+    }
+  }
+}
