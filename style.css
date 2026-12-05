@@ -31,7 +31,6 @@
 html {
   min-height: 100%;
   color-scheme: dark;
-  scroll-behavior: smooth;
 }
 
 body {
@@ -3045,8 +3044,19 @@ button[class~="bg-yellow-300"] {
   }
 }
 
-html,
-body {
+html {
   height: 100%;
-  overflow: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  height: auto;
+  min-height: 100%;
+}
+
+body,
+body.pitch-bg {
+  background-attachment: fixed !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
 }
