@@ -1644,6 +1644,8 @@ body > footer {
 body {
   position: relative;
   isolation: isolate;
+  height: 100000%;
+  overflow: hidden;
 }
 
 .ambient-pitch-motion {
